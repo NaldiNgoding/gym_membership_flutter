@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "218433848372",
+    "firebase_url": "https://gym-membership-ubm-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "gym-membership-ubm",
+    "storage_bucket": "gym-membership-ubm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:218433848372:android:da1541073ed0b05fb5b661",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqm4IbhI9YCXx6K8W79qUFr9DuPmbhqvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
